@@ -1,0 +1,1 @@
+Banks 1-8 are the bottom round buttons, normally used for clip stop in Ableton. Banks 9-14 are the side round buttons. FL should display a help message telling you what bank is selected, and which channels are in the bank.
